@@ -1,0 +1,4 @@
+/* LOOK "daylight": colours and type only. */
+@font-face{font-family:Plex;src:url(plex-500.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--wall:#d9d6d1;--ink:#1b1a18;--on-dark:#fff;--font:Plex,"Helvetica Neue",Arial,sans-serif;
+--label-hubbi-elik:#b9b2a6;--label-latin-foj-30:#2a2a2d;--label-law-biwaata:#d79aa8;--label-mutran-foj-66:#efe8da;--label-blu-penguin:#4a5fae}
